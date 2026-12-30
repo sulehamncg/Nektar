@@ -2,13 +2,13 @@
 
 Godot ile geliştirilmiş, 3 bölümlük bir 2D platform oyunu.
 
-- **Oyna (itch.io):** [https://suleha.itch.io/nektar]
+- **Oyna (itch.io):** https://suleha.itch.io/nektar
 - **Game Jam:** https://itch.io/jam/pfg-platform-games
-- **Geliştirenler:** [Suleha Meryem Munçuğ]
+- **Geliştirenler:** Suleha Meryem Munçuğ
 
 ## Proje Hakkında
 
-[**Nektar**'da, uzaylı istilasının ardından zehirli atıklarla ve hurdalarla kaplanan ıssız bir dünyada küçük bir tırtıl olan **Pupa**'yı yönetirsiniz. Pupa kelebek olup buradan kurtulmak istiyor; bunun için gereken enerji de geriye kalan temiz çiçeklerin nektarında. Orman ve harabe şehirler arasında asitlerden, tuzaklardan ve düşmanlardan kaçarak bu çiçekleri toplamanız gerekiyor.]
+**Nektar**'da, uzaylı istilasının ardından zehirli atıklarla ve hurdalarla kaplanan ıssız bir dünyada küçük bir tırtıl olan **Pupa**'yı yönetirsiniz. Pupa kelebek olup buradan kurtulmak istiyor; bunun için gereken enerji de geriye kalan temiz çiçeklerin nektarında. Orman ve harabe şehirler arasında asitlerden, tuzaklardan ve düşmanlardan kaçarak bu çiçekleri toplamanız gerekiyor.
 
 ## Oynanış
 
@@ -27,8 +27,8 @@ Godot ile geliştirilmiş, 3 bölümlük bir 2D platform oyunu.
 
 | Eylem | Tuş |
 |---|---|
-| Hareket | [Yön tuşları] |
-| Zıplama | [Boşluk tuşu] |
+| Hareket | Yön tuşları |
+| Zıplama | Boşluk tuşu |
 | Saldırı | J / X |
 | Duraklatma | Esc veya sağ üstteki buton |
 | Menü seçimi | Fare |
