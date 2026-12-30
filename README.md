@@ -2,7 +2,7 @@
 
 Godot ile geliştirilmiş, 3 bölümlük bir 2D platform oyunu.
 
-- **Oyna (itch.io):** [LİNK]
+- **Oyna (itch.io):** [https://suleha.itch.io/nektar]
 - **Game Jam:** https://itch.io/jam/pfg-platform-games
 - **Geliştirenler:** [Suleha Meryem Munçuğ]
 
