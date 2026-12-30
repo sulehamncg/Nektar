@@ -1,0 +1,108 @@
+[gd_scene format=3 uid="uid://bvjhyabhx8e0i"]
+
+[ext_resource type="Script" uid="uid://domyi75bwl5ad" path="res://Scripts/GameUI.gd" id="1_djqdb"]
+[ext_resource type="Texture2D" uid="uid://dl1hgdasdbrle" path="res://Assets/video/çiçek.png" id="2_oo7xa"]
+[ext_resource type="FontFile" uid="uid://62vbs32y77f6" path="res://Assets/Fonts/Nootype - Radikal Bold.otf" id="3_it0hs"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lndkr"]
+bg_color = Color(0.08601307, 8.901181e-06, 0.09115007, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7qsfn"]
+bg_color = Color(1, 0.65384775, 0.73835146, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[node name="GameUI" type="Control" unique_id=855020092]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 23.0
+offset_top = 22.0
+offset_bottom = -132.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_djqdb")
+
+[node name="Score" type="Control" parent="." unique_id=934493847]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_left = 66.0
+offset_top = 3.0
+offset_right = 106.0
+offset_bottom = 43.0
+
+[node name="ScoreTexture" type="TextureRect" parent="Score" unique_id=502500845]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = -6.0
+offset_top = -103.0
+offset_right = 92.0
+offset_bottom = 89.0
+rotation = 0.6824237
+texture = ExtResource("2_oo7xa")
+stretch_mode = 4
+
+[node name="ScoreLabel" type="Label" parent="Score" unique_id=716423281]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 100.0
+offset_top = 40.0
+offset_right = 141.0
+offset_bottom = 75.0
+theme_override_colors/font_color = Color(0.7894561, 0.9999998, 0.91203076, 1)
+theme_override_colors/font_outline_color = Color(1, 0.7647059, 0.80784315, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("3_it0hs")
+theme_override_font_sizes/font_size = 32
+text = "x 3"
+
+[node name="FlowerBar" type="ProgressBar" parent="Score" unique_id=1257332399]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 1.2750001
+anchor_right = 0.5
+anchor_bottom = 1.2750001
+offset_left = -28.0
+offset_top = -32.000004
+offset_right = 225.50006
+offset_bottom = -1.9999962
+theme_override_styles/background = SubResource("StyleBoxFlat_lndkr")
+theme_override_styles/fill = SubResource("StyleBoxFlat_7qsfn")
+show_percentage = false
+
+[node name="FlowerLabel" type="Label" parent="Score" unique_id=766268253]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 86.0
+offset_top = 24.0
+offset_right = 145.0
+offset_bottom = 43.0
+theme_override_fonts/font = ExtResource("3_it0hs")
+theme_override_font_sizes/font_size = 18
+
+[node name="PauseButton" type="Button" parent="." unique_id=2129892064]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -74.0
+offset_top = 19.0
+offset_right = -29.0
+offset_bottom = 63.0
+grow_horizontal = 0
+theme_override_colors/font_color = Color(1, 0.45490196, 0.6156863, 1)
+theme_override_fonts/font = ExtResource("3_it0hs")
+theme_override_font_sizes/font_size = 36
+text = "II"
+flat = true

@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://cyti38f0lagf2"]
+
+[ext_resource type="Script" uid="uid://dlsrb11rgmv50" path="res://Scripts/LevelFinishDoor.gd" id="1_bto8y"]
+[ext_resource type="Texture2D" uid="uid://dk1kvejyd06q1" path="res://Assets/kapı4.png" id="2_ahmow"]
+[ext_resource type="VideoStream" uid="uid://pxld1b5eeaeu" path="res://Assets/video/cicek-yukleme-koyu.ogv" id="3_36i70"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_34g1n"]
+size = Vector2(71, 99)
+
+[node name="LevelFinishDoor" type="Area2D" unique_id=656775535]
+position = Vector2(0, -9)
+script = ExtResource("1_bto8y")
+ending_video = ExtResource("3_36i70")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1958045847]
+z_index = -4
+position = Vector2(6.000003, 40)
+scale = Vector2(0.047134135, 0.054439936)
+texture = ExtResource("2_ahmow")
+region_rect = Rect2(320, 320, 64, 64)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=271853339]
+position = Vector2(0.5, 2.5)
+shape = SubResource("RectangleShape2D_34g1n")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dgyq7cd7y0j6y"]
+
+[ext_resource type="Script" uid="uid://72ydirnwy3hb" path="res://Scripts/LevelEndVideo.gd" id="1_k57rl"]
+[ext_resource type="VideoStream" uid="uid://pxld1b5eeaeu" path="res://Assets/video/cicek-yukleme-koyu.ogv" id="2_ccmsc"]
+
+[node name="LevelEndVideo" type="CanvasLayer" unique_id=792668852]
+script = ExtResource("1_k57rl")
+
+[node name="Control" type="Control" parent="." unique_id=1452151478]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="Control" unique_id=1235089229]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+stream = ExtResource("2_ccmsc")

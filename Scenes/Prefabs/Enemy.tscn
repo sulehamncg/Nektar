@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://bnsj7u3iw7b70"]
+
+[ext_resource type="Script" uid="uid://dvn7oep8ujsq5" path="res://Scripts/Enemy.gd" id="1_enemy"]
+[ext_resource type="Texture2D" uid="uid://rofaahcr37s0" path="res://Assets/Spritesheet/platformerPack_enemy.png" id="2_enemytex"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0p0aa"]
+atlas = ExtResource("2_enemytex")
+region = Rect2(0, 110, 80, 110)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ijqxc"]
+atlas = ExtResource("2_enemytex")
+region = Rect2(0, 0, 80, 110)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kfuwx"]
+atlas = ExtResource("2_enemytex")
+region = Rect2(80, 0, 80, 110)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_enemy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0p0aa")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ijqxc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kfuwx")
+}],
+"loop": 1,
+"name": &"Walk",
+"speed": 6.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_enemy"]
+radius = 21.0
+height = 72.0
+
+[node name="Enemy" type="CharacterBody2D" unique_id=1092112689 groups=["Traps"]]
+collision_layer = 2
+script = ExtResource("1_enemy")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1694535915]
+position = Vector2(-2.999999, -51)
+scale = Vector2(0.9474077, 0.94740766)
+sprite_frames = SubResource("SpriteFrames_enemy")
+animation = &"Walk"
+frame = 1
+frame_progress = 0.11069596
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1235281777]
+position = Vector2(0, -41)
+shape = SubResource("CapsuleShape2D_enemy")
+
+[node name="LedgeCheck" type="RayCast2D" parent="." unique_id=1623491003]
+position = Vector2(30, -8)
+target_position = Vector2(0, 28)
